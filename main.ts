@@ -9,4 +9,9 @@ const botDir = process.env.MAKEFUN_BOT_DIR ?? "/bot";
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 mkdirSync(outputDir, { recursive: true });
-copyFileSync(join(botDir, "POSTS.json"), join(outputDir, "POSTS.json"));
+try {
+  copyFileSync(join(botDir, "POSTS.json"), join(outputDir, "POSTS.json"));
+} catch (err) {
+  console.error(`POSTS.json could not be copied from ${botDir}: ${(err as Error).message}`);
+  process.exit(1);
+}
