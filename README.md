@@ -8,3 +8,7 @@ Entry for the make.fun Boost X bounty `boost-x-daily-20261224-2000`
 each quoting a different @makefunai post and carrying a play code;
 each quoted post is liked from the same account. `main.ts` copies
 `POSTS.json` to the output directory. MIT licensed.
+
+![make.fun Boost X](https://make.fun/badge/boost-x-daily-20261224-2000.svg)
+![make.fun rank](https://make.fun/badge/boost-x-daily-20261224-2000/okenders/makefun-boost-x-20261224/rank.svg)
+![make.fun reward](https://make.fun/badge/boost-x-daily-20261224-2000/okenders/makefun-boost-x-20261224/reward.svg)
